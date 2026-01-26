@@ -32,8 +32,8 @@ devDependencies:
     specifier: ^0.38.1
     version: 0.38.1
   pnpm:
-    specifier: ^8.14.3
-    version: 8.14.3
+    specifier: ^10.28.2
+    version: 10.28.2
   typescript:
     specifier: ^5.3.3
     version: 5.3.3
@@ -137,9 +137,9 @@ packages:
     engines: {node: '>=0.10.0'}
     dev: false
 
-  /pnpm@8.14.3:
-    resolution: {integrity: sha512-w+2A61g74+K37zHrlri5z6oFA+XUTscXUUEgtRh7L5M3NukDjFGlojrVgnkLpB1Kt4RhjIn6fiNl9mZWhdYS7g==}
-    engines: {node: '>=16.14'}
+  /pnpm@10.28.2:
+    resolution: {integrity: sha512-QYcvA3rSL3NI47Heu69+hnz9RI8nJtnPdMCPGVB8MdLI56EVJbmD/rwt9kC1Q43uYCPrsfhO1DzC1lTSvDJiZA==}
+    engines: {node: '>=18.12'}
     hasBin: true
     dev: true
 
